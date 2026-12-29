@@ -1,10 +1,10 @@
 {
-  "name": "OmegaSolve – Pfeil-Labyrinth",
-  "short_name": "OmegaSolve",
+  "name": "Arrow Lab",
+  "short_name": "Arrow Lab",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "landscape",
   "background_color": "#FFF3DA",
   "theme_color": "#FFF3DA",
   "lang": "de",
